@@ -1,4 +1,4 @@
-Welcome to the sis wiki!
+当你打开时我知道你在干什么，住手！
 
 http://67.220.90.21
 
